@@ -14,3 +14,7 @@
 - **Finding:** Sandwich has the most leftovers (48). Friday has more waste (128) than Monday (42).
 - **Limits:** The data only has two days (Monday and Friday) in one week, so it is too small to be sure.
 - **AI use:** I used Claude to help me understand the activity and check my answers. I reviewed and understood everything I submitted.
+
+ Lab 3: Python Data Drills
+- Notebook: Lab3_Lumaban.ipynb
+- Practiced variables, loops, lists and dictionaries, reading and writing files, and debugging code with AI.
